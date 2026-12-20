@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-19T12:26:30.324Z",
+  "generatedAt": "2026-12-20T12:33:04.604Z",
   "profile": {
     "login": "Abdulrezak-halid",
     "name": "Abdulrezak Halit",
     "url": "https://github.com/Abdulrezak-halid",
     "avatarUrl": "https://avatars.githubusercontent.com/u/133590051?v=4",
-    "publicRepos": 30,
+    "publicRepos": 20,
     "followers": 55,
     "following": 73,
     "email": "abdulrezak.khaled@gmail.com",
     "joinedAt": "2023-05-14T15:43:43Z"
   },
   "totals": {
-    "repositories": 30,
-    "sourceRepositories": 29,
-    "stars": 4,
+    "repositories": 20,
+    "sourceRepositories": 20,
+    "stars": 2,
     "forks": 1,
     "openIssues": 42
   },
   "topLanguages": [
     {
       "name": "Python",
-      "count": 10
+      "count": 7
     },
     {
       "name": "TypeScript",
-      "count": 10
+      "count": 7
     },
     {
       "name": "JavaScript",
-      "count": 4
+      "count": 3
     },
     {
       "name": "C++",
@@ -55,17 +55,17 @@
       {
         "key": "2026-03",
         "label": "26/03",
-        "count": 2
+        "count": 0
       },
       {
         "key": "2026-04",
         "label": "26/04",
-        "count": 3
+        "count": 2
       },
       {
         "key": "2026-05",
         "label": "26/05",
-        "count": 7
+        "count": 6
       },
       {
         "key": "2026-06",
@@ -85,17 +85,17 @@
       {
         "key": "2026-09",
         "label": "26/09",
-        "count": 4
+        "count": 2
       },
       {
         "key": "2026-10",
         "label": "26/10",
-        "count": 2
+        "count": 0
       },
       {
         "key": "2026-11",
         "label": "26/11",
-        "count": 3
+        "count": 2
       },
       {
         "key": "2026-12",
@@ -106,15 +106,15 @@
     "languagesByRepo": [
       {
         "name": "Python",
-        "count": 10
+        "count": 7
       },
       {
         "name": "TypeScript",
-        "count": 10
+        "count": 7
       },
       {
         "name": "JavaScript",
-        "count": 4
+        "count": 3
       },
       {
         "name": "C++",
@@ -128,15 +128,15 @@
     "languagesByCommit": [
       {
         "name": "Python",
-        "count": 10
+        "count": 7
       },
       {
         "name": "TypeScript",
-        "count": 10
+        "count": 7
       },
       {
         "name": "JavaScript",
-        "count": 4
+        "count": 3
       },
       {
         "name": "C++",
@@ -160,15 +160,6 @@
       "updatedAt": "2026-11-23T19:06:52Z"
     },
     {
-      "name": "clinic-digital-transformation",
-      "url": "https://github.com/Abdulrezak-halid/clinic-digital-transformation",
-      "description": "Physiotherapist – Clinic Management",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "updatedAt": "2026-11-18T17:21:18Z"
-    },
-    {
       "name": "repo-insight-card",
       "url": "https://github.com/Abdulrezak-halid/repo-insight-card",
       "description": null,
@@ -178,22 +169,31 @@
       "updatedAt": "2026-11-11T15:30:50Z"
     },
     {
-      "name": "personal-information-dashboard",
-      "url": "https://github.com/Abdulrezak-halid/personal-information-dashboard",
-      "description": null,
-      "language": "TypeScript",
-      "stars": 1,
-      "forks": 0,
-      "updatedAt": "2026-10-13T14:34:46Z"
-    },
-    {
-      "name": "life-management-system",
-      "url": "https://github.com/Abdulrezak-halid/life-management-system",
+      "name": "abod-portfolio",
+      "url": "https://github.com/Abdulrezak-halid/abod-portfolio",
       "description": null,
       "language": "TypeScript",
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-10-01T14:21:10Z"
+      "updatedAt": "2026-09-06T13:05:40Z"
+    },
+    {
+      "name": "ai-snake-game",
+      "url": "https://github.com/Abdulrezak-halid/ai-snake-game",
+      "description": "A collection of two snake games built with Python - featuring both a hand-tracking AI version using computer vision and a classic keyboard-controlled version.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-09-02T14:46:37Z"
+    },
+    {
+      "name": "money-tracker",
+      "url": "https://github.com/Abdulrezak-halid/money-tracker",
+      "description": "ParaTakip is a modern, responsive personal finance application",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-08-04T11:36:30Z"
     }
   ]
 }
